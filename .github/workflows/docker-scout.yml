@@ -16,7 +16,9 @@ concurrency:
   group: docker-scout-${{ github.ref }}
   cancel-in-progress: true
 env:
-  IMAGE: ghcr.io/lightyagami28/bot-lite-downloader
+  # Namespace GHCR = proprietario del repository (organizzazione): il GITHUB_TOKEN
+  # del workflow non puo pubblicare nel namespace personale.
+  IMAGE: ghcr.io/lightyagamideveloper/bot-lite-downloader
 jobs:
   image:
     name: Build, attestazioni e Docker Scout
