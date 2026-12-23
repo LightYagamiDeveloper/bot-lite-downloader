@@ -33,8 +33,10 @@ jobs:
           cache: pip
           cache-dependency-path: requirements-dev.lock
       - name: Install dependencies
+        # Su Windows il lock include pip (dipendenza di pip-api): va invocato `python -m pip`,
+        # altrimenti pip rifiuta di modificare se stesso (pypa/pip#1299).
         run: |
-          pip install --require-hashes --only-binary :all: --no-binary pyaes -r requirements-dev.lock
+          python -m pip install --require-hashes --only-binary :all: --no-binary pyaes -r requirements-dev.lock
       - name: Run tests with coverage
         env:
           PYTHONPATH: ${{ github.workspace }}
