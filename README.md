@@ -3,7 +3,7 @@
 <!-- ── Row 1 — Identity ─────────────────────────────────────────────────── -->
 
 [![Python](https://img.shields.io/badge/python-3.12%2B-3776AB?logo=python&logoColor=white)](https://python.org)
-[![Version](https://img.shields.io/badge/version-1.2.0-f97316?logo=git&logoColor=white)](https://github.com/LightYagami28/bot-lite-downloader/releases)
+[![Version](https://img.shields.io/badge/version-1.2.0-f97316?logo=git&logoColor=white)](https://github.com/LightYagamiDeveloper/bot-lite-downloader/releases)
 [![License: MIT](https://img.shields.io/badge/license-MIT-22c55e?logo=opensourceinitiative&logoColor=white)](LICENSE)
 [![Telegram](https://img.shields.io/badge/channel-LinuxBotsNews-26A5E4?logo=telegram&logoColor=white)](https://t.me/LinuxBotsNews)
 
@@ -16,11 +16,11 @@
 
 <!-- ── Row 3 — Security & deps ──────────────────────────────────────────── -->
 
-[![SonarQube Linux](https://github.com/LightYagami28/bot-lite-downloader/actions/workflows/sonarqube-linux.yml/badge.svg)](https://github.com/LightYagami28/bot-lite-downloader/actions/workflows/sonarqube-linux.yml)
-[![SonarQube macOS](https://github.com/LightYagami28/bot-lite-downloader/actions/workflows/sonarqube-macos.yml/badge.svg)](https://github.com/LightYagami28/bot-lite-downloader/actions/workflows/sonarqube-macos.yml)
-[![SonarQube Windows](https://github.com/LightYagami28/bot-lite-downloader/actions/workflows/sonarqube-windows.yml/badge.svg)](https://github.com/LightYagami28/bot-lite-downloader/actions/workflows/sonarqube-windows.yml)
-[![Docker Scout](https://github.com/LightYagami28/bot-lite-downloader/actions/workflows/docker-scout.yml/badge.svg)](https://github.com/LightYagami28/bot-lite-downloader/actions/workflows/docker-scout.yml)
-[![Dependabot](https://img.shields.io/badge/dependabot-enabled-0366d6?logo=dependabot&logoColor=white)](https://github.com/LightYagami28/bot-lite-downloader/network/updates)
+[![SonarQube Linux](https://github.com/LightYagamiDeveloper/bot-lite-downloader/actions/workflows/sonarqube-linux.yml/badge.svg)](https://github.com/LightYagamiDeveloper/bot-lite-downloader/actions/workflows/sonarqube-linux.yml)
+[![SonarQube macOS](https://github.com/LightYagamiDeveloper/bot-lite-downloader/actions/workflows/sonarqube-macos.yml/badge.svg)](https://github.com/LightYagamiDeveloper/bot-lite-downloader/actions/workflows/sonarqube-macos.yml)
+[![SonarQube Windows](https://github.com/LightYagamiDeveloper/bot-lite-downloader/actions/workflows/sonarqube-windows.yml/badge.svg)](https://github.com/LightYagamiDeveloper/bot-lite-downloader/actions/workflows/sonarqube-windows.yml)
+[![Docker Scout](https://github.com/LightYagamiDeveloper/bot-lite-downloader/actions/workflows/docker-scout.yml/badge.svg)](https://github.com/LightYagamiDeveloper/bot-lite-downloader/actions/workflows/docker-scout.yml)
+[![Dependabot](https://img.shields.io/badge/dependabot-enabled-0366d6?logo=dependabot&logoColor=white)](https://github.com/LightYagamiDeveloper/bot-lite-downloader/network/updates)
 
 <!-- ── Row 4 — Stack ────────────────────────────────────────────────────── -->
 
@@ -74,8 +74,7 @@ accessible directly inside Telegram.
 
 ## Requirements
 
-- Python 3.12+ (3.14 recommended for CI and the Docker image; 3.15 also
-  supported) or Docker
+- Python 3.12+ (CI runs 3.14; the Docker image uses 3.15-slim-trixie) or Docker
 - ffmpeg in `PATH` (bundled in the Docker image)
 - Telegram API credentials and a bot token
 
@@ -97,7 +96,7 @@ Design and stack details: [`SPEC.md`](SPEC.md).
 ### Docker (recommended)
 
 ```bash
-git clone https://github.com/LightYagami28/bot-lite-downloader.git
+git clone https://github.com/LightYagamiDeveloper/bot-lite-downloader.git
 cd bot-lite-downloader
 cp .env.example .env
 # Fill in API_ID, API_HASH, BOT_TOKEN, SUDO_USERS
@@ -107,7 +106,7 @@ docker compose up -d
 ### Manual
 
 ```bash
-git clone https://github.com/LightYagami28/bot-lite-downloader.git
+git clone https://github.com/LightYagamiDeveloper/bot-lite-downloader.git
 cd bot-lite-downloader
 pip install -r requirements.txt
 cp .env.example .env   # fill in your values
@@ -300,6 +299,8 @@ BotLite-Downloader/
 │   ├── client.py            # Telethon singleton + shared runtime state
 │   ├── config.py            # Env var / .env loader
 │   ├── db.py                # SQLite: ban list + download counters
+│   ├── errors.py            # Shared error types
+│   ├── voice.py             # Optional voice-chat playback
 │   ├── downloader/
 │   │   ├── __init__.py      # Public download() API
 │   │   ├── ytdlp.py         # yt-dlp engine
