@@ -6,9 +6,9 @@ Changelog](https://keepachangelog.com/), versioning
 
 ## [Unreleased]
 
-### Added
+### Changed
 
-- (da compilare)
+- README: indice dei contenuti.
 
 ## [0.1.0] - 2026-11-05
 
