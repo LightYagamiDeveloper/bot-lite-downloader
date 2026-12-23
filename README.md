@@ -46,6 +46,24 @@ accessible directly inside Telegram.
 
 ---
 
+## Contents
+
+- [Features](#features)
+- [Requirements](#requirements)
+- [Tests](#tests)
+- [Quick Start](#quick-start)
+- [Configuration](#configuration)
+- [WebApp Dashboard](#webapp-dashboard)
+- [Cookie Setup (optional)](#cookie-setup-optional)
+- [Commands](#commands)
+- [Maintenance and release policy](#maintenance-and-release-policy)
+- [Running as a systemd service](#running-as-a-systemd-service)
+- [Project Structure](#project-structure)
+- [Security](#security)
+- [Origin & Credits](#origin--credits)
+- [License](#license)
+- [Documentation](#documentation)
+
 ## Features
 
 - **1 000+ sites** — YouTube, TikTok, Instagram, Twitter/X, Reddit, Pinterest,
