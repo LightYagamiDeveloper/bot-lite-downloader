@@ -491,9 +491,9 @@ frozenlist==1.8.0 \
     # via
     #   aiohttp
     #   aiosignal
-gallery-dl==1.32.22 \
-    --hash=sha256:4f5aa4ce08a192783bae93c97107faf93541a39b5780a979ea6a2e4793f4bc91 \
-    --hash=sha256:f174599733cb80aa579efc14304850de9b1704f217b220b52bbd34f9d5187655
+gallery-dl==1.32.23 \
+    --hash=sha256:b965261f9f5680313683c6f50b8f55b4add428206f7a400ac6755eb02111f378 \
+    --hash=sha256:f21e8e5f821e631f5c0e4a38fb33603ce5c00a7cb7ff16866327296133eeac8c
     # via -r requirements.txt
 idna==3.20 \
     --hash=sha256:a7db850025b95ded1eae8a46181a1a6c56c92c96f0e2b005d9ff8dc0210cab44 \
