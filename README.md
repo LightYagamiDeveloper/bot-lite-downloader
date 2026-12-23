@@ -46,8 +46,7 @@ accessible directly inside Telegram.
 
 ---
 
-<details>
-<summary><b>Contents</b></summary>
+## Contents
 
 - [Features](#features)
 - [Requirements](#requirements)
@@ -64,8 +63,6 @@ accessible directly inside Telegram.
 - [Origin & Credits](#origin--credits)
 - [License](#license)
 - [Documentation](#documentation)
-
-</details>
 
 ## Features
 
