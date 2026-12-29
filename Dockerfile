@@ -33,7 +33,7 @@ RUN apt-get update \
     && apt-get clean \
     && rm -rf /var/lib/apt/lists/* \
     && python -m pip uninstall --yes pip \
-    && rm -rf /usr/local/lib/python3.14/ensurepip/_bundled
+    && rm -rf /usr/local/lib/python3.15/ensurepip/_bundled
 
 COPY --from=builder /opt/venv /opt/venv
 
@@ -42,7 +42,7 @@ COPY botlite/ ./botlite/
 COPY run.py .
 
 RUN groupadd --system --gid 10001 botlite \
-    && useradd --system --uid 10001 --gid 10001 --no-create-home --home-dir /app \
+    && useradd --uid 10001 --gid 10001 --no-create-home --home-dir /app \
         --shell /usr/sbin/nologin botlite \
     && mkdir -p /data \
     && chown -R 10001:10001 /app /data
