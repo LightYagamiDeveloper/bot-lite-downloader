@@ -27,7 +27,7 @@ jobs:
     permissions:
       contents: read
       packages: write
-      id-token: write  # nosemgrep: codacy.yaml.security.hard-coded-tokens
+      id-token: write
       attestations: write
     env:
       PUBLISH: ${{ github.event_name != 'pull_request' }}

@@ -1,7 +1,3 @@
----
-repo: LightYagamiDeveloper/bot-lite-downloader
-tags: [roadmap]
----
 # Roadmap
 
 ## Obiettivo

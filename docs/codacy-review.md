@@ -1,9 +1,6 @@
----
-titolo: Revisione finding Codacy
-aggiornato: 2026-11-22
----
+# Revisione finding Codacy - bot-lite-downloader
 
-# Revisione finding Codacy — bot-lite-downloader
+Aggiornato: 2026-11-22
 
 ## Metodo
 
