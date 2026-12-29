@@ -202,7 +202,8 @@ exiting.
 - Safe for rolling deployments
 - Docker/systemd expect signal handlers
 
-**Never skip**: This is why `setup_signals()` exists.
+**Keep it in place**: this is why `setup_signals()` exists, unless the process
+model no longer needs signal handling.
 
 ---
 

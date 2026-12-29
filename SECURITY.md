@@ -53,7 +53,7 @@ in the pytest suite: `tests/test_config.py` (lines 77, 78, 85, 86, 87, 88, 95)
 and `tests/test_gallery.py` (lines 114, 115, 116, 117, 126, 133, 143).
 
 These are **pytest assertions, not runtime checks**. The suite is run by pytest
-without `python -O`, so the optimiser never removes them; `assert` is the
+without `python -O`, so the optimiser does not remove them; `assert` is the
 assertion mechanism pytest itself uses. Rewriting them as `if ...: raise` would
 only restate the same checks less readably, and deleting them would delete the
 tests. No suppressions are added and the assertions stay unchanged. This is a
@@ -76,7 +76,8 @@ scope, not a credential: it lets the attestation step fetch a short-lived OIDC
 token (see <https://docs.github.com/en/actions/concepts/security/oidc>). No token
 value is stored in the repository; Docker Hub and GHCR credentials come from
 the `DOCKER_SCOUT_USER`, `DOCKER_SCOUT_PAT` and `GITHUB_TOKEN` secrets. This
-finding is a false positive and the permission must stay for attestations.
+finding is a false positive and the permission should stay for attestations
+unless the attestation step is removed.
 
 ### Kubernetes credentials
 
